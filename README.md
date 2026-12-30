@@ -110,3 +110,11 @@ The results indicate that the model captured a substantial portion of the variat
 
 ```r
 install.packages(c("dplyr", "ggplot2", "corrplot", "caret", "rpart", "rpart.plot"))
+```
+
+5. Run the script from top to bottom.
+
+## Author
+
+**Jashandeep Kaur**  
+BCA – Data Science, UPES
